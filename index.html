@@ -3,14 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <title>LJ's Treasure Island</title>
-    <link rel="stylesheet" href="https://pyscript.net/releases/2025.11.1/core.css">
-    <script type="module" src="https://pyscript.net/releases/2025.11.1/core.js"></script>
+    <link rel="stylesheet" href="https://pyscript.net">
+    <script type="module" src="https://pyscript.net"></script>
 </head>
 <body style="background-color: #1e1e1e; color: #00ff00; font-family: monospace; padding: 20px;">
     <h2>LJ's Treasure Island</h2>
     <p><em>(Give the terminal a few seconds to load...)</em></p>
     
-    <script type="py" terminal worker>
+    <script type="py" terminal>
+from pyscript import window
+input = lambda prompt="": window.prompt(prompt) or ""
+
 # PASTE YOUR PYTHON CODE BELOW THIS LINE
 print(r'''
 *******************************************************************************
@@ -97,5 +100,7 @@ elif warning == "N" or warning == "n":
     print("GAME OVER")
 else:
     print("Sorry, incorrect input. GAME OVER")
+        
+
         
 
